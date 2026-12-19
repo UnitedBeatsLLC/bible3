@@ -69,6 +69,19 @@ can always tell corpus from apparatus from framing at a glance.
    they are, commentary with the trivia layer's digressive energy turned all
    the way up — hilarious, absurd, emotional, and always outside the
    imported text, always labeled.
+6. **The Sumerian T4 restoration (Robert, Dec 18, 2026, 11:40 PM EST:
+   "and put the fart and sex jokes from ancient sumerian tablets back in
+   bible3 as well").** The earthy material from the ancient Sumerian
+   proverb tablets belongs in bible3's T4 correlative layer — the Stage 3
+   overlay sheets' T4 correlations and the framing/commentary layer —
+   labeled and provenanced as Sumerian T4 material, exactly where the
+   framework's correlative-wisdom tier puts the world's oldest wisdom
+   tradition. Two disciplines: the fidelity firewall is unmoved (apparatus
+   and framing only, never inside the imported §2/§3 text), and sourcing
+   honesty (only jokes actually attested in the Sumerian proverb corpus,
+   each cited to its collection — ETCSL / Alster's edition; nothing
+   invented and passed off as ancient). Seed file:
+   `apparatus/sumerian-t4-seed.md` in the bible3 repo.
 
 ## Volume shape
 
