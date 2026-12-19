@@ -1,0 +1,95 @@
+{
+ "framework": "christocentric-wisdom-framework",
+ "authority_hierarchy": [
+  {
+   "tier": 1,
+   "name": "Sayings attributed to Jesus",
+   "status": "Absolute authority",
+   "produces": [
+    "Definite Rule (clear, unambiguous)",
+    "Possible Definite Rules (two or more, where translations/interpretation genuinely diverge)"
+   ]
+  },
+  {
+   "tier": 2,
+   "name": "Commands given by God in the Old Testament, especially Numbers, Deuteronomy, Leviticus",
+   "status": "High authority",
+   "produces": [
+    "General Instruction (Law) where Jesus does not speak; strongest where corroborated across other traditions"
+   ]
+  },
+  {
+   "tier": 3,
+   "name": "Rest of Scripture, Old and New Testament",
+   "status": "Supporting authority",
+   "notes": "Read under both lenses: distinct historical origins/contexts, and one unified timeless Word."
+  },
+  {
+   "tier": 4,
+   "name": "Correlative world wisdom",
+   "status": "Correlative context only — never outranks tiers 1-3",
+   "scope": [
+    "Zen koans",
+    "Sumerian proverbs",
+    "Egyptian mythology",
+    "Gnosticism",
+    "Kabbalah",
+    "Hermeticism",
+    "Freemasonry",
+    "Taoism",
+    "Buddhism",
+    "Islam and Sufism",
+    "Hinduism",
+    "Stoicism",
+    "New Age and New Thought",
+    "Law of One and Q'uo",
+    "manifesting and reality-shifting traditions"
+   ],
+   "produces": [
+    "Guideline (where traditions converge and Jesus is silent)",
+    "Notation of contradiction (where traditions conflict with each other or with tiers 1-3)"
+   ]
+  }
+ ],
+ "sin_severity_tiers": [
+  {
+   "tier": "I",
+   "name": "Severance: closing oneself to God",
+   "source": "Muse Wonder run, Part 2"
+  },
+  {
+   "tier": "II",
+   "name": "Destruction of the person",
+   "source": "Muse Wonder run, Part 2"
+  },
+  {
+   "tier": "III",
+   "name": "Corruption of covenant, body, and truth",
+   "source": "Muse Wonder run, Part 2"
+  },
+  {
+   "tier": "IV",
+   "name": "Disorders of the inner life that feed Tiers I-III",
+   "source": "Muse Wonder run, Part 2"
+  },
+  {
+   "tier": "V",
+   "name": "Ceremonial, dietary, and contextual prohibitions relativised by Jesus himself",
+   "source": "Muse Wonder run, Part 2"
+  },
+  {
+   "tier": "VI (Ambiguous Zone)",
+   "name": "Ritual, purity, and ceremonial laws — explicitly commanded in Leviticus/Deuteronomy, generally ignored today, application disputed",
+   "source": "Gemini 3.5 Flash run on robertpelloni.com/NNT (sibling run, not Muse Wonder)",
+   "flag": "provenance differs — see README"
+  }
+ ],
+ "dual_lens": [
+  "Historical/critical: texts in their distinct contexts, original languages, historical progression",
+  "Infallible/unified: canonical Scripture as a singular, timeless whole; external texts as secondary reflections or parallels"
+ ],
+ "standing_notations": [
+  "Tablet condensations are temporary, dynamic examples only — not objects or idols (Exodus 20:4-6 / Deuteronomy 5:8-10).",
+  "The synthesized commandments are a labelled synthesis; they do not claim to add to Scripture."
+ ]
+}

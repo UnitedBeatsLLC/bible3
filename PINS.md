@@ -1,0 +1,42 @@
+# bible3 — import pins
+
+Every imported tree in this repo is pinned to an exact upstream commit.
+Re-pinning is always deliberate and recorded here; nothing updates silently.
+
+## corpus/ — the bible2 corpus
+
+- Source: **robertpelloni/bible2**, commit
+  `968981801c66d6c34b5761a087fc70b71e1f441b` (the canonical head at import:
+  the batch-152 API head plus the README title revision "THE HOLIER
+  BIBLE").
+- Imported: Dec 18, 2026, via `git archive <pin>` from the bible2
+  repository — the full tree, byte-identical (356 files).
+- Importer's note: bible2's own later commits (the bible3 plan and style
+  directives in its docs) postdate this pin and are NOT in `corpus/`; the
+  corpus is the books, the registry, the summaries, and the extracts as
+  they stood at the pin. The plan document itself is carried separately
+  at `docs/BIBLE3-PLAN.md` in its current form.
+
+## nnt/ — the NNT apparatus (Input B)
+
+- Source: **robertpelloni/christocentric-wisdom-framework**, commit
+  `440c65421c5ac492865c6d0e747d8096c1ae5dcb` (the bible3-input package
+  commit; the Muse Wonder NNT run itself is commit `e478a82`).
+- Imported: Dec 18, 2026, from `nnt/bible3-input/` at that commit —
+  `hierarchy.json`, `commandments.json` (30 synthesized commandments),
+  `sins.json` (18 sins, severity_rank 1–18, tiers I–V),
+  `stage3-template.md` and `stage4-procedure.md` (verbatim framework
+  originals from Robert's 2025-09-24 ChatGPT session), and the package
+  `README.md` manifest — placed under `nnt/bible3-input/` here, plus the
+  full human-readable run at `nnt/muse-wonder-nnt-section-2026-12-18.md`.
+- Provenance flags carried with the pin (from the source manifest):
+  - The hierarchy's "Tier VI (Ambiguous Zone)" entry comes from the
+    sibling Gemini 3.5 Flash run on robertpelloni.com/NNT, NOT from
+    Muse Wonder. bible3's T1-override check treats it as
+    separately-provenanced and never mixes sources.
+  - The Muse Wonder run's wording is DRAFT (no read-every-word pass
+    from Robert yet); its structure, hierarchy, and ordering are the
+    stable mapping surface.
+  - Further full NNT runs from other models will arrive upstream as
+    separate variants under `nnt/runs/`; bible3 will import each on its
+    own provenance, never substituted.

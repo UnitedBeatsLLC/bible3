@@ -1,0 +1,150 @@
+{
+ "source": "Muse Wonder NNT run, 2026-12-18",
+ "ordering": "most severe to least severe",
+ "sins": [
+  {
+   "tier": "Tier I — Severance: closing oneself to God",
+   "rank_in_tier": 1,
+   "title": "Blasphemy against the Holy Spirit",
+   "description": "— the persistent, knowing attribution of God's manifest good to evil, and final refusal of grace. The one sin Jesus calls unforgivable, not because God will not forgive but because the person will not receive.",
+   "basis_and_correlates": "Definite Rule — Matthew 12:31–32; Mark 3:28–30; Luke 12:10. Disputed: whether it can be committed unknowingly, and whether it is a single act or a settled state — traditions divide; notated, not settled here.",
+   "severity_rank": 1
+  },
+  {
+   "tier": "Tier I — Severance: closing oneself to God",
+   "rank_in_tier": 2,
+   "title": "Idolatry, in all its modern forms",
+   "description": "— putting wealth, power, nation, self, or any created thing in God's place. Mammon is named by Jesus as a rival *master*, not a neutral tool.",
+   "basis_and_correlates": "Definite Rule as to Mammon — Matthew 6:24; General Instruction — Exodus 20:3–6; Deuteronomy 6:13–15. Correlates: Buddhist attachment, upadana; Hindu maya mistaken for the real.",
+   "severity_rank": 2
+  },
+  {
+   "tier": "Tier I — Severance: closing oneself to God",
+   "rank_in_tier": 3,
+   "title": "Hypocrisy and spiritual pride that blocks others",
+   "description": "— whitewashed tombs; laying heavy burdens on others while not lifting a finger; shutting the Kingdom in people's faces. Jesus reserves his longest, fiercest condemnation in the Gospels for this, ahead of the sins of the flesh.",
+   "basis_and_correlates": "Definite Rule — Matthew 23, whole chapter; Luke 11:37–54; Matthew 6:1–5.",
+   "severity_rank": 3
+  },
+  {
+   "tier": "Tier II — Destruction of the person",
+   "rank_in_tier": 4,
+   "title": "Murder, and the hatred and contempt that are its root.",
+   "description": "“Raca” and “you fool” are placed by Jesus on the same slope as killing; the act and the contempt differ in degree, not in kind.",
+   "basis_and_correlates": "Definite Rule — Matthew 5:21–22; General Instruction — Exodus 20:13; Genesis 9:6. Correlates: ahimsa in Buddhism, Jainism, Hinduism; Ma'at against the shedding of innocent blood.",
+   "severity_rank": 4
+  },
+  {
+   "tier": "Tier II — Destruction of the person",
+   "rank_in_tier": 5,
+   "title": "Causing the innocent or the young in faith to stumble; abuse and exploitation of children and the vulnerable.",
+   "description": "Millstone language — the most violent image Jesus uses about any sinner.",
+   "basis_and_correlates": "Definite Rule — Matthew 18:6–7; Mark 9:42; Luke 17:1–2.",
+   "severity_rank": 5
+  },
+  {
+   "tier": "Tier II — Destruction of the person",
+   "rank_in_tier": 6,
+   "title": "Oppression of the poor, the worker, the widow, the orphan, and the stranger",
+   "description": "— withholding wages, devouring widows' houses, neglecting the hungry at the gate. Condemned by Jesus, by the Law, and by the prophets in one unbroken line.",
+   "basis_and_correlates": "Definite Rule — Matthew 25:41–46; Mark 12:38–40; General Instruction — Deuteronomy 24:14–15; Exodus 22:22–24; Amos 5; James 5:1–6. Correlates: Islamic prohibition of consuming the orphan's property; Sumerian royal duty to the weak.",
+   "severity_rank": 6
+  },
+  {
+   "tier": "Tier II — Destruction of the person",
+   "rank_in_tier": 7,
+   "title": "Unforgiveness and refusal of mercy",
+   "description": "— the unforgiving servant is handed over precisely because he received mercy and would not pass it on; the petition “forgive us as we forgive” cuts both ways.",
+   "basis_and_correlates": "Definite Rule — Matthew 6:14–15; 18:23–35.",
+   "severity_rank": 7
+  },
+  {
+   "tier": "Tier III — Corruption of covenant, body, and truth",
+   "rank_in_tier": 8,
+   "title": "Adultery, sexual exploitation, and lust that treats a person as an object.",
+   "description": "The violation is of covenant and of the other's personhood at once; the heart-level definition is Jesus' own intensification of the seventh commandment.",
+   "basis_and_correlates": "Definite Rule — Matthew 5:27–30; 19:18; General Instruction — Exodus 20:14; Leviticus 20:10. The scope of porneia is disputed — Part 3.",
+   "severity_rank": 8
+  },
+  {
+   "tier": "Tier III — Corruption of covenant, body, and truth",
+   "rank_in_tier": 9,
+   "title": "False witness, perjury, slander, and corrupt speech",
+   "description": "— what comes out of the mouth defiles; false testimony in the Law can cost an innocent man his life, which is why it sits this high.",
+   "basis_and_correlates": "Definite Rule — Matthew 15:18–20; 19:18; General Instruction — Exodus 20:16; Leviticus 19:16; Deuteronomy 19:16–21. Correlates: Buddhist right speech; Hammurabi §§1–4 on false accusation.",
+   "severity_rank": 9
+  },
+  {
+   "tier": "Tier III — Corruption of covenant, body, and truth",
+   "rank_in_tier": 10,
+   "title": "Theft, fraud, extortion, and unjust gain",
+   "description": "— including the respectable forms: dishonest scales, withheld wages (also #6), and temple commerce that makes prayer a market.",
+   "basis_and_correlates": "Definite Rule — Matthew 19:18; 21:12–13; General Instruction — Exodus 20:15; Leviticus 19:11, 35–36; Deuteronomy 25:13–16.",
+   "severity_rank": 10
+  },
+  {
+   "tier": "Tier III — Corruption of covenant, body, and truth",
+   "rank_in_tier": 11,
+   "title": "Greed and covetousness",
+   "description": "— wanting the neighbour's house, spouse, goods, or life; the barn-building fool is called a fool by God, not by men.",
+   "basis_and_correlates": "Definite Rule — Luke 12:15–21; General Instruction — Exodus 20:17; Deuteronomy 5:21. Correlates: the Buddhist second noble truth — craving, tanha, as the root of suffering.",
+   "severity_rank": 11
+  },
+  {
+   "tier": "Tier III — Corruption of covenant, body, and truth",
+   "rank_in_tier": 12,
+   "title": "Taking God's name in vain and rash, manipulative oaths",
+   "description": "— using the sacred name, or swearing itself, as leverage for ordinary dishonesty.",
+   "basis_and_correlates": "Definite Rule — Matthew 5:33–37; General Instruction — Exodus 20:7; Leviticus 19:12.",
+   "severity_rank": 12
+  },
+  {
+   "tier": "Tier IV — Disorders of the inner life that feed Tiers I–III",
+   "rank_in_tier": 13,
+   "title": "Anxiety, fear, and practical unbelief",
+   "description": "— treated by Jesus not as a crime but as a failure of trust to be answered with the birds and the lilies; ranked here, low as a “sin,” high as a root.",
+   "basis_and_correlates": "Definite Rule as teaching — Matthew 6:25–34.",
+   "severity_rank": 13
+  },
+  {
+   "tier": "Tier IV — Disorders of the inner life that feed Tiers I–III",
+   "rank_in_tier": 14,
+   "title": "Spiritual sloth, ingratitude, and burying what was entrusted",
+   "description": "— the one-talent servant; the invited guests who made excuses.",
+   "basis_and_correlates": "Definite Rule — Matthew 25:14–30; Luke 14:16–24.",
+   "severity_rank": 14
+  },
+  {
+   "tier": "Tier IV — Disorders of the inner life that feed Tiers I–III",
+   "rank_in_tier": 15,
+   "title": "Gluttony, drunkenness, and dissipation that dull watchfulness",
+   "description": "— “lest your hearts be weighed down”; Noah's generation was eating and drinking, and knew nothing.",
+   "basis_and_correlates": "Definite Rule as warning — Luke 21:34; Matthew 24:37–39. Correlates: Buddhist fifth precept; Levitical sobriety for priests, Leviticus 10:9.",
+   "severity_rank": 15
+  },
+  {
+   "tier": "Tier IV — Disorders of the inner life that feed Tiers I–III",
+   "rank_in_tier": 16,
+   "title": "Neglect of rest — one's own, one's servants', one's animals', one's land's.",
+   "description": "Workaholism is a modern virtue and a Sabbath violation; the Law protects even the ox and the field.",
+   "basis_and_correlates": "General Instruction — Exodus 20:8–11; 23:10–12; Deuteronomy 5:12–15.",
+   "severity_rank": 16
+  },
+  {
+   "tier": "Tier V — Ceremonial, dietary, and contextual prohibitions relativised by Jesus himself",
+   "rank_in_tier": 17,
+   "title": "Dietary and purity infractions",
+   "description": "(unclean foods, ritual hand-washing, corpse and fabric rules). Commanded in Leviticus 11 and Deuteronomy 14 as General Instructions for Israel's holiness — and explicitly relativised by the hierarchy's top level: “it is not what goes into the mouth that defiles a man.” Ranked last *because Jesus ranked them last*, which is the framework working as designed, not an embarrassment to it.",
+   "basis_and_correlates": "General Instruction — Leviticus 11; Deuteronomy 14; overridden in application — Mark 7:14–23; Matthew 15:10–20; Acts 10–11. Disputed between traditions to this day — Messianic Jewish and some Adventist practice differs; notated.",
+   "severity_rank": 17
+  },
+  {
+   "tier": "Tier V — Ceremonial, dietary, and contextual prohibitions relativised by Jesus himself",
+   "rank_in_tier": 18,
+   "title": "Sabbath technicalities",
+   "description": "(grain-plucking, carrying, healing as “work”). Where the rule and mercy collided, Jesus chose mercy and claimed lordship over the Sabbath itself. *(Mark 2:23–28; Matthew 12:1–14; John 5, 9.)* *Practices widely treated as grave today that this hierarchy does **not** place high, because Jesus does not address them directly, are left where the evidence leaves them — under General Instruction and tradition, argued in Part 3 — rather than promoted by inference. That restraint is the framework, applied to its own author.* ---",
+   "basis_and_correlates": "",
+   "severity_rank": 18
+  }
+ ]
+}
