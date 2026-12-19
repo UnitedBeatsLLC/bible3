@@ -30,5 +30,12 @@ amazing, emotional.
   question Dec 18, 2026: this repo, pinned imports).
 - Production order: pilot chapters Genesis / Matthew / Romans first, then
   canonical order. Chapters finalize only for bible2-closed books.
+- **Pilot BUILT (Dec 19, 2026)** — `chapters/01-genesis.md`,
+  `chapters/02-matthew.md`, `chapters/03-romans.md`: each carries the
+  book's corpus close imported verbatim (verified byte-identical against
+  the pin), a tier map, a sin ledger with the T1-override check,
+  commandment feeds verified against the apparatus's own basis fields, a
+  worked Stage 3 overlay sheet, and T4 correlations (including the
+  Sumerian layer). Awaiting Robert/main review before mass production.
 - Master volume: **The Holiest Bible 3** — title ruled by Robert
   Dec 19, 2026, superseding the working title *The Holier Bible 3*.

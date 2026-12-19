@@ -1,6 +1,9 @@
 # bible3 — combination plan (DRAFT for Robert/main, Dec 18, 2026)
 
-**Status: PLAN ONLY. No mass production until Robert/main approve this structure.**
+**Status: structure APPROVED by Robert Dec 19, 2026 ("approve all");
+pilot (Genesis / Matthew / Romans) BUILT Dec 19, 2026 in the bible3
+repo's `chapters/` — awaiting Robert/main review before mass
+production.**
 
 Robert's directive (main chat, Dec 18, 2026, 11:24 PM EST): "please combine
 into bible3 and make extremely ten thousand times more extreme intense
