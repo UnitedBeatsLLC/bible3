@@ -45,14 +45,18 @@ Re-pinning is always deliberate and recorded here; nothing updates silently.
   - Further full NNT runs from other models will arrive upstream as
     separate variants under `nnt/runs/`; bible3 will import each on its
     own provenance, never substituted.
-- Variants available upstream, NOT imported (as of Dec 19, 2026):
-  - **MiMo v2.6 Pro** — `nnt/runs/mimo-v2.6-pro.md` at upstream commit
-    `c50a65c` (39 commandments, 33 ranked sins, full disputes apparatus).
-  - **Helium** (Gemini web) — `nnt/runs/helium.md` at upstream commit
-    `1802c283` (30 commandments, sins in 4 severity categories; its tier
+- Variants SAVED in-repo, NOT imported (Robert's order, Dec 19, 2026 —
+  "save bible3 input stuff"; copies byte-identical to upstream,
+  SHA-256 verified at save time; see `nnt/runs/README.md`):
+  - **MiMo v2.6 Pro** — `nnt/runs/mimo-v2.6-pro.md` (upstream
+    christocentric-wisdom-framework @ `c50a65c`; 39 commandments, 33
+    ranked sins, full disputes apparatus).
+  - **Helium** (Gemini web) — `nnt/runs/helium.md` (upstream @
+    `1802c283`; 30 commandments, sins in 4 severity categories; its tier
     scheme differs from Muse Wonder's — Tier 3 = corroborating world
     religions, Tier 4 = esoteric/syncretic — provenanced in its header;
     schemes are never merged silently).
-  Importing either variant is a deliberate re-pin decision for
-  Robert/main; the `nnt/` import above (Muse Wonder, `440c654`) is the
-  pilot's apparatus and is unchanged.
+  Saving is not importing: the `nnt/` import above (Muse Wonder,
+  `440c654`) is the pilot's apparatus and is unchanged. Using either
+  variant requires a deliberate, recorded re-pin decision by
+  Robert/main.
