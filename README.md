@@ -30,5 +30,5 @@ amazing, emotional.
   question Dec 18, 2026: this repo, pinned imports).
 - Production order: pilot chapters Genesis / Matthew / Romans first, then
   canonical order. Chapters finalize only for bible2-closed books.
-- Master volume: working title *The Holier Bible 3* — Robert names the
-  real one.
+- Master volume: **The Holiest Bible 3** — title ruled by Robert
+  Dec 19, 2026, superseding the working title *The Holier Bible 3*.

@@ -96,8 +96,8 @@ synthesized commandments, the severity table (the NNT apparatus, imported).
 Map, its sin ledger with T1-override check, its commandment feeds, its
 intensified framing. **Back matter** — the two-way commandment index, the
 canon-wide severity leaderboard, the T1-override register.
-Master volume title: working title *The Holier Bible 3* — Robert names the
-real one.
+Master volume title: **The Holiest Bible 3** — ruled by Robert Dec 19,
+2026 (12:17 AM EST), superseding the working title *The Holier Bible 3*.
 
 ## Home (lane recommendation, Robert/main rule)
 
@@ -161,6 +161,6 @@ Robert/main, not a lane default.
 ## Open questions for Robert/main
 
 1. Home: separate bible3 repo (recommended) or a tree inside bible2?
-2. Master volume title.
+2. Master volume title. — RULED Dec 19, 2026: **The Holiest Bible 3**.
 3. Does bible3 feed the Bibley show's framing later, or stay a book line?
    (Not needed for the pilot.)
