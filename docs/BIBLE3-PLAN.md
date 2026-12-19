@@ -139,6 +139,25 @@ being probed under a no-substitution rule and will arrive as separate
 Input B variants under `nnt/runs/` — the pilot proceeds on the Muse
 Wonder package alone.
 
+**VARIANTS ARRIVED (Dec 19, 2026, ~12:09 AM EST), recorded, NOT imported:**
+(i) **MiMo v2.6 Pro** — `nnt/runs/mimo-v2.6-pro.md` at upstream commit
+`c50a65c`: 39 commandments, 33 sins severity-ordered, full
+disputes/contradictions apparatus; also live as the top section of
+robertpelloni.com/NNT (verified signed-out by the source lane).
+(ii) **Helium** (Gemini web, Helium tier, Plus plan; Robert ruled this run
+Dec 19, 12:04 AM EST) — `nnt/runs/helium.md` + `helium-section.html` at
+upstream commit `1802c283` (the extended-apparatus pin): 30 commandments
+with tablet condensations, sins in 4 severity categories, disputes /
+root-word / ignored-rules notation. Provenance caution: Helium's own tier
+scheme differs from Muse Wonder's (its Tier 3 = corroborating world
+religions, Tier 4 = esoteric/syncretic) — the model's own output,
+provenanced in its file header; the schemes are never merged silently.
+Status: both variants are available upstream as separate Input B variants,
+each importable on its own provenance under the no-substitution rule. The
+bible3-input pin at `440c654` (Muse Wonder) is UNCHANGED, and the pilot
+proceeds on it; importing a variant is a deliberate re-pin decision for
+Robert/main, not a lane default.
+
 ## Open questions for Robert/main
 
 1. Home: separate bible3 repo (recommended) or a tree inside bible2?
