@@ -16,6 +16,11 @@ Re-pinning is always deliberate and recorded here; nothing updates silently.
   corpus is the books, the registry, the summaries, and the extracts as
   they stood at the pin. The plan document itself is carried separately
   at `docs/BIBLE3-PLAN.md` in its current form.
+- Naming (Robert, Dec 18, 2026): this import is the **bible2** corpus.
+  **bible2.5** is bible2's own intensified generation (the 1,000× line —
+  Colossians onward plus the trivia retrofits), a separate line from the
+  corpus pinned here. bible2.5 material enters bible3 only by its own
+  deliberate pin, under its own name.
 
 ## nnt/ — the NNT apparatus (Input B)
 

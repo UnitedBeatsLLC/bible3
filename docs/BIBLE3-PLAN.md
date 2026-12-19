@@ -16,7 +16,12 @@ directive). Same fidelity boundary in both lines.
 - **Input A — the bible2 corpus:** the 50 closed books (and the 16 to come),
   their unit files (§1–§5), book closes, trivia layer, and the primitive
   registry. The fidelity layer. Imported **byte-identical** at a pinned
-  bible2 commit; never edited inside bible3.
+  bible2 commit; never edited inside bible3. (Naming, Robert Dec 18, 2026:
+  the corpus is **bible2**; **bible2.5** is bible2's own intensified
+  generation — the 1,000× line, Colossians onward plus the trivia
+  retrofits. bible3's Input A is the bible2 corpus; bible2.5 material
+  reaches bible3 only as and when it is itself pinned and imported, under
+  its own name — the two lines are never conflated.)
 - **Input B — the NNT apparatus:** the christocentric framework being
   regenerated as Muse Wonder in the christocentric-wisdom-framework lane
   for the /NNT page — the hierarchy of authority (1. Christ's sayings →
