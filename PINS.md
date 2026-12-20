@@ -80,3 +80,14 @@ Re-pinning is always deliberate and recorded here; nothing updates silently.
   neither variant displaces B1 silently. There is no
   "Hydrogen" run: the name maps to the Helium run, which
   imports AS HELIUM, never relabeled.
+
+## Trailing chapters' source (Dec 20, 2026)
+
+Chapters 55 onward (2 Timothy → Revelation) draw their §2 closes
+from the bible2 corpus **at its completion** — bible2 main
+`1e56666e` (Dec 20, 2026), the full 66-book canon — imported
+verbatim per chapter, containment-verified at build time. The
+`corpus/` tree in this repo still stands at the Dec 19 re-pin
+(`da6f55b0`, 54 books); the formal re-pin of `corpus/` to the
+completed canon is the trailing step of the production run, to
+be executed and recorded here when the chapter run closes.
