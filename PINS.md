@@ -58,9 +58,11 @@ Re-pinning is always deliberate and recorded here; nothing updates silently.
   - Further full NNT runs from other models will arrive upstream as
     separate variants under `nnt/runs/`; bible3 will import each on its
     own provenance, never substituted.
-- Variants SAVED in-repo, NOT imported (Robert's order, Dec 19, 2026 —
-  "save bible3 input stuff"; copies byte-identical to upstream,
-  SHA-256 verified at save time; see `nnt/runs/README.md`):
+- Variants in-repo (saved Dec 19, 2026 on Robert's order;
+  **IMPORTED as Input B variants Dec 20, 2026** on Robert's
+  directive "import new nnt stuff into bible2-4 etc" — copies
+  byte-identical to upstream, SHA-256 verified; see
+  `nnt/runs/README.md`):
   - **MiMo v2.6 Pro** — `nnt/runs/mimo-v2.6-pro.md` (upstream
     christocentric-wisdom-framework @ `c50a65c`; 39 commandments, 33
     ranked sins, full disputes apparatus).
@@ -69,7 +71,12 @@ Re-pinning is always deliberate and recorded here; nothing updates silently.
     scheme differs from Muse Wonder's — Tier 3 = corroborating world
     religions, Tier 4 = esoteric/syncretic — provenanced in its header;
     schemes are never merged silently).
-  Saving is not importing: the `nnt/` import above (Muse Wonder,
-  `440c654`) is the pilot's apparatus and is unchanged. Using either
-  variant requires a deliberate, recorded re-pin decision by
-  Robert/main.
+  Import status (Dec 20, 2026): the variants are IMPORTED as
+  additional Input B variants — **B2 = MiMo, B3 = Helium** —
+  each under its own provenance label. The `nnt/` import above
+  (Muse Wonder, `440c654`) remains the canonical Input B
+  (B1) and every chapter built so far draws on it alone; using
+  B2/B3 in a chapter is a recorded, per-chapter decision, and
+  neither variant displaces B1 silently. There is no
+  "Hydrogen" run: the name maps to the Helium run, which
+  imports AS HELIUM, never relabeled.

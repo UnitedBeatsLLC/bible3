@@ -1,16 +1,23 @@
-# nnt/runs/ — saved Input B variants (SAVED, NOT IMPORTED)
+# nnt/runs/ — Input B variants (IMPORTED Dec 20, 2026)
 
-Robert's order (Dec 19, 2026, 12:22 AM EST): "save bible3 input stuff."
-These two full NNT runs are preserved in this repo as named, provenanced
-variants alongside the pinned Muse Wonder package at `nnt/bible3-input/`.
+Saved Dec 19, 2026 under Robert's order ("save bible3 input
+stuff"); **IMPORTED Dec 20, 2026** under Robert's directive
+(main chat, Dec 20, 2026, 00:52 EST: "import new nnt stuff
+into bible2-4 etc"). The saved-not-imported status is lifted:
+these two full NNT runs are now bible3 **Input B variants** —
+**B2 (MiMo)** and **B3 (Helium)** — additional apparatuses
+alongside the canonical Input B.
 
-**Saving is not importing.** The pilot's apparatus pin is UNCHANGED:
-`nnt/bible3-input/` at christocentric-wisdom-framework `440c654` (Muse
-Wonder). Nothing in bible3's chapters draws on these files. Importing
-either variant — as a second apparatus, a comparison layer, or a
-replacement — is a deliberate re-pin decision for Robert/main, taken on
-the record when it comes. Each file's own header carries its full
-provenance (model, route, date, prompt); the entries below add the
+**The canonical pin is UNCHANGED.** bible3's Input B of
+record remains the Muse Wonder package at `nnt/bible3-input/`
+(christocentric-wisdom-framework `440c654`); every chapter
+built so far draws on it alone. The variants land under their
+own provenance labels, in their own location, and are
+available for comparison and apparatus work. Nothing is
+silently swapped, and no chapter is retroactively re-based:
+any use of B2/B3 in a chapter is a recorded, per-chapter
+decision. Each file's own header carries its full provenance
+(model, route, date, prompt); the entries below add the
 upstream pins and bible3's standing cautions.
 
 ## The variants
@@ -40,6 +47,9 @@ upstream pins and bible3's standing cautions.
 ## The rule for this folder
 
 Variants arrive here on their own provenance, whole and unedited
-(the files above are byte-identical to their upstream sources). A
-variant is *preserved* by being saved here; it is *used* only by a
-recorded re-pin.
+(the files above are byte-identical to their upstream sources).
+A variant is *preserved* by being saved here; since Dec 20,
+2026 it is also *imported* — an available Input B variant
+(B2/B3) under its own label. It becomes a chapter's apparatus
+only by a recorded, per-chapter decision; the canonical B1 pin
+is never displaced silently.
