@@ -86,8 +86,12 @@ Re-pinning is always deliberate and recorded here; nothing updates silently.
 Chapters 55 onward (2 Timothy → Revelation) draw their §2 closes
 from the bible2 corpus **at its completion** — bible2 main
 `1e56666e` (Dec 20, 2026), the full 66-book canon — imported
-verbatim per chapter, containment-verified at build time. The
-`corpus/` tree in this repo still stands at the Dec 19 re-pin
-(`da6f55b0`, 54 books); the formal re-pin of `corpus/` to the
-completed canon is the trailing step of the production run, to
-be executed and recorded here when the chapter run closes.
+verbatim per chapter, containment-verified at build time.
+
+**Formal re-pin EXECUTED Dec 20, 2026** (after the chapter run
+closed at 66 of 66): the `corpus/` tree was replaced wholesale
+with the completed bible2 tree at `1e56666e` — 416 files,
+verified byte-identical to the source tree by full recursive
+diff (excluding `.git`). The corpus now stands at the completed
+canon, and every chapter's §2 import is backed by the pinned
+tree in this repo.

@@ -286,9 +286,53 @@ Units 1–2 (Eph 1:1 – 5:21)
 follow; Unit 3 (Eph 5:22 –
 6:24) and the book close
 complete Ephesians.
-Philippians is next.
+Philippians Units 1–2 (Phil 1:1 –
+3:21) follow; Unit 3 (Phil 4:1 –
+4:23) and the book close complete
+Philippians — the first book closed
+with the trivia layer in place.
+Colossians Units 1–3 (Col 1:1 –
+4:18) and the book close complete
+Colossians. 1 Thessalonians and
+2 Thessalonians and 1 Timothy each
+follow in three units with their
+book closes, trivia included.
+2 Timothy Units 1–3 (2 Tim 1:1 –
+4:22) and the book close complete
+2 Timothy. Titus Units 1–2 (Titus 1:1 –
+3:15) and the book close complete
+Titus. Philemon Unit 1 (Phlm 1 –
+25) and the book close complete
+Philemon. Hebrews Units 1–5
+(Heb 1:1 – 13:25) and the book
+close complete Hebrews. James Units
+1–3 (Jas 1:1 – 5:20) and the book
+close complete James. 1 Peter Units
+1–3 (1 Pet 1:1 – 5:14) and the book
+close complete 1 Peter. 2 Peter Units
+1–2 (2 Pet 1:1 – 3:18) and the book
+close complete 2 Peter. 1 John Units
+1–3 (1 John 1:1 – 5:21) and the book
+close complete 1 John. 2 John Unit 1
+(2 John 1–13) and the book close
+complete 2 John. 3 John Unit 1
+(3 John 1–14) and the book close
+complete 3 John. Jude Unit 1 (Jude
+1–25) and the book close complete
+Jude. Revelation Units 1–6 (Rev
+1:1 – 22:21) and the book close
+complete Revelation — and with it
+the whole Bible: 66 of 66 books,
+Genesis to Revelation, every book
+reduced and rewritten, every book
+with its trivia layer (natively
+from Philippians on, by the R1–R7
+retrofits before). The registry
+closes at 27 additions beyond the
+seed set, none added after
+Deuteronomy.
 `MASTER-SUMMARY.md` at the root
-compiles all 50 completed books'
+compiles all 66 completed books'
 closing summaries.
 
 **Scope (Dec 16, 2026):** Robert's direction — "bible2 keep going
