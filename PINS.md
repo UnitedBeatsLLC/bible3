@@ -11,6 +11,19 @@ Re-pinning is always deliberate and recorded here; nothing updates silently.
   BIBLE").
 - Imported: Dec 18, 2026, via `git archive <pin>` from the bible2
   repository — the full tree, byte-identical (356 files).
+- **RE-PINNED (deliberate, Dec 19, 2026, under Robert's "bible3
+  approve"):** corpus now at **robertpelloni/bible2 `da6f55b0`**
+  (GitHub main, read-back verified by main) — 377 files, imported
+  from the commit tarball. The re-pin sweeps in: Genesis Unit 1
+  built in full (`books/genesis/01-creation.md`), the R1 Genesis
+  trivia, the Dec 19 reconciliation, and the CANONICAL Colossians
+  (the parallel line's 3-unit build). It also brings the parallel
+  line's 1 Thessalonians, 2 Thessalonians, and 1 Timothy —
+  canonical corpus now **54 of 66 books**. Chapter 08 (Colossians)
+  was re-sourced from the canonical close in the same pass; the
+  superseded duplicate close (this lane's 2-unit build) survives
+  only in bible2's history at `463f095`, pending Robert's
+  disposition ruling.
 - Importer's note: bible2's own later commits (the bible3 plan and style
   directives in its docs) postdate this pin and are NOT in `corpus/`; the
   corpus is the books, the registry, the summaries, and the extracts as

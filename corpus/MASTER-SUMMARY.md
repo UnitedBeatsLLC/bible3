@@ -31,8 +31,11 @@ when a book closes, its section is added here.
 - **Coverage:** 16 of 16 narrative units reduced and rewritten, Gen 1:1 –
   50:26, every unit in the 5-section format (source range / reduction /
   rewrite / disagreements kept as data / new primitives with proving
-  passages). Unit 1 is the founding worked example at
-  `examples/genesis-1.md`; Units 2–16 live in this folder.
+  passages). Unit 1 lives in this folder at `01-creation.md`,
+  built Dec 19, 2026 in the full format from the founding
+  worked example at `examples/genesis-1.md` (kept as the
+  historical seed it was promoted from); Units 2–16 live in
+  this folder.
 - **Registry growth across the book:** 21 primitives added beyond the seed
   set, each with a proving passage in `docs/PRIMITIVES.md` — Separate, Fill,
   Rest, Form, Eat, Animal, Dust, JoinedTo, Unashamed, Deceive, Kill,
@@ -58,6 +61,163 @@ when a book closes, its section is added here.
   Egypt and a twice-stated promise — "God will visit you… carry up my bones"
   (50:24–25). Exodus opens inside that promise. The Exodus lane work begins
   at Exodus Unit 1 with the registry exactly as Genesis left it.
+## Trivia — the argued-over passages (retrofit R1)
+
+*Enhancement layer (added Dec 17, 2026, under Robert's order;
+Genesis retrofitted in batch R1, Dec 19, 2026): the passages
+this book's readers have fought over, reported as arguments —
+not settled here. Labels: VERIFIED = the manuscript or
+historical record says so; SPLIT = scholars divide, and the
+divide is the datum; TRADITION = later reception, labeled as
+such. The trivia reports what people have argued the text
+says; it never rewrites what the text says.*
+
+**"Let us make man in our image" (1:26).** The canon's first
+plural. Readings on record across three millennia: God
+addressing his heavenly council (the reading most historical
+scholars now favor — the council is on stage elsewhere, Job
+1–2, 1 Kings 22, Isaiah 6); a plural of majesty or
+self-deliberation; and the church's Trinitarian reading, which
+is reception, however venerable. The text does not identify
+the addressees, and the image that follows is singular —
+"in the image of God he created him." The argument is the
+datum. **SPLIT.**
+
+**Two creation accounts (1:1–2:4a; 2:4b–25).** The seams are
+not subtle: different order of making, different name for God,
+man created after the animals in one and before them in the
+other, woman from a rib in the second and simultaneous in the
+first ("male and female he created them," 1:27). Source
+criticism files them as two traditions (P and J) set side by
+side; harmonizing readings (overview then detail) are the
+traditional answer. That the two accounts *stand* unmerged at
+the head of the canon is **VERIFIED** as a textual fact; what
+to make of it is **SPLIT** — and this project's standing rule
+is the one the canon itself models: both tellings kept, neither
+corrected against the other.
+
+**The serpent is never called Satan (3:1–15).** Genesis's
+tempter is "more crafty than any other beast of the field" —
+an animal, addressed as an animal, cursed as an animal. The
+identification with Satan arrives in later literature (Wisdom
+2:24; Revelation 12:9's retrospective) and becomes universal
+in Christian and popular reading. **VERIFIED** as the text's
+own wording; the identification is **TRADITION** — ancient,
+load-bearing tradition, and still an import the chapter itself
+never makes.
+
+**The sons of God and the Nephilim (6:1–4).** Four verses that
+have generated libraries. The "sons of God" as heavenly beings
+(the oldest reading — the Septuagint's *angeloi*, the Book of
+Enoch's entire Watchers epic built on this crack in the text);
+as the Sethite line intermarrying with Cainites (Augustine's
+reading, dominant in the church for a millennium); as kings or
+judges exercising a tyrant's prerogative. The Nephilim are
+"the mighty men of old, the men of renown" — and Goliath's
+lineage gets traced here by readers who cannot leave a giant
+unexplained. **SPLIT**, all three ways, with the Enochic
+reading holding the antiquity title.
+
+**Two of every animal, and seven pairs (6:19; 7:2).** Noah is
+told to bring two of every kind (6:19–20) and then seven pairs
+of the clean animals and birds (7:2–3) — and the flood story
+that follows runs on two interwoven clocks (forty days at
+7:12; a hundred and fifty at 7:24; a year by the end). The
+standard scholarly account is two sources woven; the
+harmonizing account is general instruction then specification.
+**VERIFIED** as the text's own numbers; the weaving is
+**SPLIT**.
+
+**Ham, Canaan, and the curse that was misused (9:20–27).**
+What Ham "saw" (9:22) has been argued from nakedness-as-sight
+to euphemisms darker than the text states; what is not
+arguable is where the curse lands — on **Canaan**, Ham's son,
+not on Ham — and that the passage's later career includes one
+of history's ugliest misreadings, the so-called curse of Ham
+stretched into a warrant for African slavery by readers who
+had to ignore the curse's actual address to use it. The
+misuse is **VERIFIED** reception history; the text's own aim
+is Canaan and the conquest horizon. Filed here because the
+trivia layer's job includes remembering what readers did with
+the book, not only what the book said.
+
+**The wife-sister tellings, three of them (12:10–20; 20;
+26:1–11).** Abram passes Sarai off as his sister in Egypt;
+Abraham does it again with Sarah at Gerar; Isaac does it with
+Rebekah at Gerar, in the same town, with a king of the same
+name. Source critics see variant traditions of one tale;
+narrative readers see a family pattern — the promise nearly
+traded away at borders, three times, by two generations. The
+corpus's standing rule (and the show's): the tellings are
+never merged into one event. **VERIFIED** as a triple pattern;
+its explanation is **SPLIT**.
+
+**Hagar names God (16:13).** The Egyptian slave, fled into the
+wilderness, receives the annunciation of her son's future and
+does what no patriarch in the book does: she *names* God —
+El Roi, "the God who sees me" — and the well is named for the
+seeing. It is the only act of God-naming by a human in
+Genesis, performed by its most disposable character. Later
+traditions mostly walked past it; modern readers keep stopping
+here, and the text supports the stop. **VERIFIED** as the
+narrative's own fact; what preaching did with it is
+**TRADITION**, thin until recently.
+
+**The binding of Isaac (22).** The Akedah is the most argued
+chapter in the book, and the argument is not about what
+happens — the text is brutally clear — but about what it can
+mean: Kierkegaard's *Fear and Trembling* made it philosophy's
+test case for faith against ethics; Jewish tradition reads it
+into the liturgy and, in strands of midrash, makes Isaac a
+willing adult (the Seder Olam's arithmetic makes him 37 —
+**TRADITION**); the text gives Isaac one question ("where is
+the lamb?"), one answer that is also the chapter's thesis
+("God will provide"), and then a narrative fact almost nobody
+preaches: after Moriah, Isaac and Abraham never speak to each
+other again in Genesis, and Isaac next appears coming from
+the well of the God who saw Hagar. The silences are
+**VERIFIED** as the narrative's shape; every interpretation
+built on them is argument, and the argument has never closed.
+
+**The wrestler at the Jabbok (32:24–32).** "A man" wrestles
+Jacob until dawn, cannot prevail, wrenches his hip, refuses
+his name, and blesses him with a new one. Jacob's own verdict:
+"I have seen God face to face, and yet my life has been
+delivered" — and he names the place Peniel, *face of God*.
+Hosea, looking back, calls the opponent an angel (Hos 12:4)
+and adds that Jacob wept and sought his favor — details
+Genesis does not contain. Man, angel, God: the canon itself
+gives the figure three labels and never reconciles them, and
+the corpus's rule stands — the wrestler stays unnamed.
+**VERIFIED** as a three-way textual fork, kept open.
+
+**Dinah's silence and her brothers' two verdicts (34;
+49:5–7).** Dinah speaks no word in her own chapter — a
+protected silence in this corpus's record — and the chapter
+narrates Shechem's violence, her brothers' deception and
+massacre, and Jacob's objection, which is about reputation,
+not justice ("you have brought trouble on me"). The book
+then waits fifteen chapters and delivers its real verdict in
+the deathbed blessing, where Simeon and Levi are cursed for
+this act in terms ("weapons of violence are their swords…
+in their anger they killed men") — the same act, one book,
+two registers, no reconciliation offered. The gap between
+chapter 34's silence and chapter 49's curse is where the
+arguments live. **VERIFIED** as the book's own structure.
+
+**The coffin is the last word (50:24–26).** Genesis ends with
+a corpse in a box in Egypt and a twice-repeated IOU — "God
+will surely visit you, and you shall carry up my bones from
+here" — sworn by a dying man to brothers who will all die
+before it is honored. The promise is fulfilled at Exodus
+13:19, three books of narrative later, by Moses carrying the
+bones out — **VERIFIED** as the canon's own cross-reference —
+and the coffin rides through the whole wilderness story
+unburied until Joshua 24:32. A book that opens "in the
+beginning, God" ends with an unburied box and a debt
+outstanding. Every reading of Genesis that skips the coffin
+has skipped the book's chosen ending.
+
 
 ---
 
@@ -3130,3 +3290,389 @@ beats: Euodia and Syntyche are pleaded with by name and given
 no invented reconciliation — the camera leaves them as the
 letter leaves them; "I can do all things" is never detached
 from its paragraph in any frame, caption, or card.
+
+## Colossians
+
+Colossians is complete: 3 units, the whole letter reduced
+and rewritten. The letter of the fullness held its
+architecture under the reduction without surrendering any of
+its tensions: the Christ hymn's dual "firstborn" left as
+written, the mystery defined as a person indwelling and not a
+technique, the "filling up" of Christ's afflictions kept in
+the body's grammar, the philosophy named by its effects and
+never by a doctrine the text does not supply, the fullness
+that dwells *bodily* answering the fullness the opponents were
+selling, the cross as both debt-cancelation and the powers'
+open shame, the shadow/calendar refused as a judgment seat,
+the wardrobe of put-off/put-on ending in "Christ is all, and in
+all," the household ordered inside its own proportions, the
+enslaved addressed as those serving Christ and owed an
+inheritance, the masters put under a Master, and the hand that
+closes the letter asking to be remembered in the prison.
+Believe stands in the letter as the faith by which the dead
+are raised with Christ (2:12) and the faith the readers
+continue in (1:23); Love as the bond that binds the wardrobe
+together (3:14). The letter's kept data include the
+"firstborn of all creation" fork (Unit 1 §4), the unnamed
+Colossian opponent (Unit 1 §4), the *stoicheia* doublet
+(Unit 2 §4), the "bodily" fullness (Unit 2 §4), the
+household code's one-verse-per-pair proportion and the
+slavery paragraph kept as written (Unit 3 §4), the Onesimus
+identification as TRADITION (Unit 3 §4), and the lost letter
+from Laodicea (Unit 3 §4). Registry: no additions; the
+registry stands at 27 additions beyond the seed set.
+
+## Trivia — Colossians
+
+*Enhancement layer (added under Robert's Dec 17 order): the
+passages this book's readers have fought over for two
+millennia, reported as arguments — not settled here. Labels:
+VERIFIED = the manuscript or historical record says so;
+SPLIT = scholars divide, and the divide is the datum;
+TRADITION = later reception, labeled as such.*
+
+**Who wrote Colossians?** Judged pseudonymous by a large
+share of critical scholarship — vocabulary, Christology, and
+long verbal parallels with Ephesians. The defense is also
+substantial: the personal notices in 1:1 and 4:7–18 are hard
+to invent; the theology is continuous with Philippians 2 and
+1 Cor 8:6. SPLIT. The reduction does not adjudicate.
+
+**"The firstborn of all creation" (1:15).** Rank over
+creation (heir-title; cf. Ex 4:22) or the first creature in
+time (the Arian foothold). The hymn's own verbs cut against
+the second without naming it; the word is left as written,
+and its only other use here ("firstborn from the dead," 1:18)
+is about sequence. SPLIT.
+
+**"The fullness of deity dwells bodily" (2:9).** *Plērōma*
+is almost certainly the opponents' technical term for the
+emanations; the answer is a bathos — the fullness is *bodily*
+in one person. What *sōmatikōs* modifies (incarnation; church;
+"substantially") is SPLIT.
+
+**What is a *stoicheia*? (2:8, 2:20).** Elementary practice
+or cosmic power — or both. Gal 4:3, 9 argues pedagogical;
+2:15 argues cosmic. SPLIT.
+
+**Who were the Colossian opponents?** Never named, never
+quoted. Every reconstruction is built from the letter's
+negations. VERIFIED that the letter does not name them.
+
+**Does Colossians abolish the Sabbath? (2:16).** Forbid
+disparagement (Sabbatarian) or forbid imposition
+(mainstream)? The Greek is ambiguous. SPLIT.
+
+**"Filling up what is lacking in Christ's afflictions"
+(1:24).** Merit-treasury reading (Catholic) vs. the
+Christ-body's appointed measure (Protestant/modern). The
+purpose clause helps the second; the phrase is left raw.
+SPLIT.
+
+**The household codes and the slaves (3:22–4:1).** The
+institution is present; the rhetorical center is on the
+enslaved's dignity and inheritance; the master's sentence is
+one verse of justice under a Master. The text does not
+abolish slavery. The text does not baptize it. Both facts are
+the datum.
+
+**The Onesimus of 4:9.** Identified by tradition with
+Philemon's runaway; neither letter makes the equation.
+TRADITION.
+
+**The letter from Laodicea (4:16).** Ordered and unread.
+Candidates: Ephesians; a lost letter; Philemon. VERIFIED
+that it is ordered; the letter itself is lost or
+unidentified.
+
+**"Scythian" as the bottom of the scale (3:11).** The
+proverbial savage in the first-century ethnographic scale.
+The letter dissolves the scale by naming its bottom.
+VERIFIED as reception.
+
+For the show (book = season, unit = episode): the season of
+the fullness — three episodes, one of them built around a
+hymn the congregation receives rather than a lecture Paul
+delivers. Standing lines: the unnamed opponent is never
+invented; the cross is shown as both nail and open shame;
+the household code is presented inside its own proportions.
+Protected beats: "the firstborn of all creation" is spoken as
+written; the Onesimus identification is never asserted as
+fact; the letter from Laodicea is ordered and remains unread
+on screen. The season ends on the hand that writes "Remember
+my prison," and the grace.
+
+## 1 Thessalonians
+
+1 Thessalonians is complete: 3 units, the whole letter
+reduced and rewritten. The letter of the young church held
+its paradoxes under the reduction without surrendering any
+of them: the election argued from the gospel's power and not
+from performance, the apostolic method named as nurse and
+father and night-and-day labor, the word received as the word
+of God and still at work, the separation grief named as Satan
+and answered with a congregation as the apostle's crown, the
+affliction announced before it came, the report that brings
+the apostle back to life, the prayer running from love's
+abundance to the parousia's verdict, the grief-without-hope
+prohibited and then answered with an order of resurrection,
+the day of the Lord named and its timing refused, the light's
+children given armor and not a calendar, and the closing
+triad of joy, prayer, and thanks set as the will of God in
+Christ Jesus. Believe stands in the letter as the faith by
+which the dead are raised and the living stand fast (3:2;
+3:8; 4:14); Love as the taught-by-God practice already
+running through Macedonia (4:9) and the prayer's first
+petition (3:12). The letter's kept data include the "wrath
+has come upon them at last" fork (Unit 1 §4), the unnamed
+Satanic hindrance (Unit 2 §4), the caught-up sequence
+without a timeline (Unit 3 §4), the awake/asleep doublet
+(Unit 3 §4), the Spirit-charge's underdetermination
+(Unit 3 §4), and the trichotomy's fork (Unit 3 §4).
+Registry: no additions; the registry stands at 27 additions
+beyond the seed set.
+
+## Trivia — 1 Thessalonians
+
+*Enhancement layer (added under Robert's Dec 17 order):
+VERIFIED / SPLIT / TRADITION labels. The trivia reports
+what people have argued the text says; it never rewrites
+what the text says.*
+
+**"Wrath has come upon them at last" (2:16b).** Antecedent
+and *eis telos* both disputed: Jerusalem 70 CE; ongoing
+hardening; eschatological wrath begun; "completely." The
+letter names "the Jews who killed both the Lord Jesus and
+the prophets" as the previous clause's subject. Neither
+expanded nor softened. SPLIT.
+
+**Who are "the Jews" in 2:14–16?** Hellenistic polemic;
+local synagogue authorities (Acts 17); Christian-Jewish
+opponents. Left untranslated in force; "your own
+countrymen" and "the Jews" are parallel, not identical.
+SPLIT.
+
+**The Rapture (4:13–18).** *Eis apantēsin* as the dignitary
+reception (escort *in*) or the cloud-ascending departure
+(*up*). The letter says "always with the Lord" and does not
+say where the meeting goes. SPLIT. Sequence kept; no
+timeline extracted.
+
+**"The dead in Christ will rise first" (4:16).** Two-stage
+resurrection or pastoral ordering. SPLIT.
+
+**"Asleep" (5:10).** Death or sloth. SPLIT.
+
+**"Do not quench the Spirit" (5:19–20).** Charge kept;
+scope underdetermined. VERIFIED as the charge.
+
+**"Spirit and soul and body" (5:23).** Trichotomy vs.
+dichotomy. Pastoral benediction, not anthropology. SPLIT.
+
+**Place in the canon.** Widely regarded as the earliest
+surviving Christian document (early 50s CE). Consensus,
+not a manuscript fact. VERIFIED as consensus.
+
+For the show (book = season, unit = episode): the season of
+the young church. Standing lines: the gospel arrives in
+affliction with joy; the apostle's method is night-and-day
+labor and a nurse's care; "wrath has come upon them at last"
+is spoken as written and never as a general claim about a
+people. Protected beats: the dead-in-Christ paragraph gets
+its own episode weight and is never extracted into a
+timeline chart; the Rapture sequence is staged as comfort
+for mourners; "a holy kiss" is spoken and its form is not
+resolved. The season ends on the triune grace and the
+letter read aloud to the whole assembly.
+
+## 2 Thessalonians
+
+2 Thessalonians is complete: 2 units, the whole letter
+reduced and rewritten. The letter of the hold held its
+tensions under the reduction without surrendering any of
+them: the afflictions placed inside a judgment already in
+motion, the day carrying both destinies in one sentence, the
+forged letter named as a live threat, the sequence given and
+the date refused, the man of lawlessness and the mystery of
+lawlessness set beside each other, the restraint named and
+its identity left open, the delusion given a divine cause
+behind a human refusal, the idle named and given a model and
+a limit, the discipline stated as distance and then bounded
+by "warn him as a brother," and the hand's mark named as a
+habit of the letters. Believe stands in the letter as the
+belief in the truth by which the chosen are saved (2:13) and
+the standing command to hold the tradition (2:15); Love as
+the love of God to which the hearts are directed (3:5).
+The letter's kept data include the *apostasia* fork, the
+temple's unnamed referent, the restraint's grammatical
+switch, the delusion's underdetermined order, the
+work-charge's own scope, the mark's double use, and the
+authorship split. Registry: no additions; the registry
+stands at 27 additions beyond the seed set.
+
+## Trivia — 2 Thessalonians
+
+*Enhancement layer (added under Robert's Dec 17 order):
+VERIFIED / SPLIT / TRADITION labels.*
+
+**Is it Paul's?** Pseudonymous by a larger critical share
+than 1 Thessalonians (the "not yet" as correction;
+vocabulary; formal opening and closing formula). Defense:
+personal notices and the named community problem. SPLIT.
+
+**"Unless the rebellion comes first" (2:3).** *Apostasia*:
+end-times falling away, Jewish revolt / abomination, or
+political secession. Sequence given; no calendar. SPLIT.
+
+**The man of lawlessness (2:3–4).** Little horn, beast,
+antichrist, papacy, Roman emperors, or the generic principle
+the letter itself names as already at work. SPLIT.
+
+**"Seat in the temple of God" (2:4).** Jerusalem temple (70
+CE dating argument), church as temple, heavenly temple, or
+generic sphere. SPLIT.
+
+**"He who now restrains" (2:6–7).** Masculine in v. 7,
+neuter in v. 6 — unexplained. Empire, gospel, church,
+Spirit, Michael, state, law. Real, present, temporary; then
+silence. SPLIT.
+
+**"God sends them a strong delusion" (2:11).** Divine
+hardening behind a human refusal. Order unresolved. SPLIT.
+
+**"If anyone is not willing to work, let him not eat"
+(3:10).** Conscripted into economic debates. Setting is
+named busybodies in a young persecuted congregation;
+"help the weak" stands nearby. VERIFIED as command;
+application is reception.
+
+**The "mark in every letter of mine" (3:17).** Autograph
+lost. Evidence of authenticity or of pseudepigraphy. Kept
+as the letter's claim.
+
+For the show (book = season, unit = episode): the season of
+the hold. Standing lines: the day's two destinies in one
+sentence; the man of lawlessness never given a face; the
+restraint named and never identified; the idle shown as
+busybodies in a congregation. Protected beats: 2:1–12 is an
+argument against a date, not a date; "strong delusion"
+spoken as written; the mark is a hand writing. The season
+ends on the peace of the Lord of peace and the hand's own
+letterform.
+
+## 1 Timothy
+
+1 Timothy is complete: 3 units, the whole letter reduced and
+rewritten. The letter of the charge held its tensions under
+the reduction without surrendering any of them: the charge's
+grammar named as authority, the forbidden doctrine named by
+its output and its aim named as love from a pure heart, the
+law's own use named with its vice-list kept as written, the
+sinner's case inserted as the doctrine's own exhibit ("of
+whom I am the foremost"), the shipwreck named and two persons
+handed over with the purpose clause kept, prayer for all and
+for kings grounded in the one mediator and the ransom for
+all, the women's order and the letter's hardest sentence kept
+as written, the overseer and deacon lists set as a
+trustworthy saying, the mystery of godliness's six lines kept
+as written, the later times' apostasy and asceticism named
+and the created order defended as good, the servant's
+training given its age-blind charge, the widow list kept in
+its own terms, double honor set beside the courtroom standard
+for accusations, the slaves' charge and the contentment
+economics stated, the love of money kept in its own grammar,
+the man of God given a fight and the rich given a use for
+their riches, and the deposit named as something to guard
+beside a "knowledge" falsely so called. Believe stands in the
+letter as the faith of the sound doctrine and the good
+confession (1:4-5; 1:19; 6:12-13); Love as the aim of the
+charge itself (1:5) and one of the pursued things (6:11).
+The letter's kept data include the *arsenokoitai* fork,
+"handed over to Satan," the opponents' doctrine left unnamed,
+the authorship split, 2:12's prohibition and its ground,
+2:15's childbearing fork, 3:16's six lines and the
+"vindicated by the Spirit" fork, the office-structure
+comparison, 4:1's unnamed mechanism, 4:10's *malista* fork,
+the widow-list's own terms, 6:10's grammar against its
+reception, and 6:15-16's apophatic doxology. Registry: no
+additions; the registry stands at 27 additions beyond the
+seed set.
+
+## Trivia — 1 Timothy
+
+*Enhancement layer (added under Robert's Dec 17 order):
+VERIFIED / SPLIT / TRADITION labels.*
+
+**Is it Paul's?** The Pastorals judged pseudonymous by a
+large critical majority (vocabulary, style, ecclesiology,
+"faithful sayings"). Defense: personal notices hard to
+invent; genre-sensitive vocabulary; ecclesiology readable as
+late Paul. Strong consensus against; substantial minority
+defense. SPLIT.
+
+**"Men who practice homosexuality" (1:10).**
+*Arsenokoitai*/*malakoi* — rare compound, possibly coined
+from Lev 20:13 LXX. Rendered "sodomites," "homosexuals,"
+"men who have sex with men," "abusers of themselves with
+mankind," "sexual perverts." Range and application both
+argued. The letter's list is the law's targets under the
+law's lawful use. SPLIT.
+
+**"Handed over to Satan" (1:20).** Cf. 1 Cor 5:5.
+Excommunication, permitted affliction, or pedagogical exile
+("that they may learn not to blaspheme"). SPLIT.
+
+**"I do not permit a woman to teach or to exercise authority
+over a man" (2:12).** Complementarian (creation order) vs.
+egalitarian (local remedy); *authentein* range ("to dominate"
+vs. "to have authority"). Phoebe and Junia sit beside the
+prohibition unharmonized. SPLIT.
+
+**"She will be saved through childbearing" (2:15).** Safety
+in childbirth; through the Childbearing (Christ —
+patristic); or eschatological salvation conditioned on the
+named virtues. Pronoun shifts singular to plural. SPLIT.
+
+**"The mystery of godliness" (3:16).** Hymn (like Phil 2),
+baptismal creed, or Pauline summary; "vindicated by the
+Spirit" compared to Rom 1:3-4. Six lines kept as written.
+SPLIT.
+
+**"Teachings of demons" (4:1).** Literal satanic origin;
+rhetorical attribution; first-century spiritual-powers
+idiom. Mechanism unexplained. SPLIT.
+
+**"Savior of all people, especially of those who believe"
+(4:10).** *Malista* = "above all" vs. "namely." Both halves
+kept in one sentence. SPLIT.
+
+**The widow list (5:3-16).** Order of widows, deaconess
+question, remarriage. First-century household economy, not
+canon law. VERIFIED as the letter's list; application is
+reception.
+
+**"The love of money is a root of all kinds of evils"
+(6:10).** Most quoted and most misquoted ("money is the root
+of all evil"). The letter's grammar: "the love of money,"
+"a root of all kinds of evils" — not money itself, not all
+evils. VERIFIED as written; the shortening is reception.
+
+**"The blessed and only Sovereign… unapproachable light"
+(6:15-16).** Apophatic doxology used in both directions
+(divine transcendence vs. the letter's philosophical idiom).
+Kept as written. SPLIT.
+
+For the show (book = season, unit = episode): the season of
+the charge — three episodes, one of them built around a
+household's offices and the letter's hardest sentence.
+Standing lines: the sinner's case spoken by the sinner
+himself and never softened; the law's vice-list kept as
+written; the women's prohibition and the childbearing
+sentence spoken as written and never resolved on screen; the
+six lines of the mystery of godliness spoken as written; "the
+love of money" said in its own grammar and never in the
+shortened form; the deposit guarded on screen. Protected
+beats: 2:12-15 staged as written with both readings logged
+and never adjudicated; 4:10's two halves in one sentence;
+6:10 never shortened. The season ends on the guard of the
+deposit and "Grace be with you."
