@@ -6,7 +6,9 @@ stuff"); **IMPORTED Dec 20, 2026** under Robert's directive
 into bible2-4 etc"). The saved-not-imported status is lifted:
 these two full NNT runs are now bible3 **Input B variants** —
 **B2 (MiMo)** and **B3 (Helium)** — additional apparatuses
-alongside the canonical Input B.
+alongside the canonical Input B. *(Dec 21, 2026: B3 (Helium) was
+REMOVED from this repo on Robert's ruling — see its entry below.
+B2 stands.)*
 
 **The canonical pin is UNCHANGED.** bible3's Input B of
 record remains the Muse Wonder package at `nnt/bible3-input/`
@@ -30,19 +32,19 @@ upstream pins and bible3's standing cautions.
   gateway, Dec 18, 2026: 39 commandments, 33 sins severity-ordered, full
   disputes/contradictions apparatus. Also live as the top section of
   robertpelloni.com/NNT.
-- **Helium** (Gemini web, Helium tier, Plus plan — the run Robert ruled
-  Dec 19, 2026, 12:04 AM EST) — `helium.md` (21,329 bytes; SHA-256
-  `1626c61348fca9b24f9bcfc9120ccb8098ecbcde67dc83db976556a2f50eea62`,
-  verified identical to the source copy at save time).
-  Upstream: christocentric-wisdom-framework `nnt/runs/helium.md` at
-  commit `1802c283`. 30 commandments with tablet condensations, sins in
-  4 severity categories, disputes/root-word/ignored-rules notation.
-  **Provenance caution (standing): Helium's own tier scheme differs from
-  Muse Wonder's — its Tier 3 = corroborating world religions, its
-  Tier 4 = esoteric/syncretic material.** That is the model's own
-  output, provenanced in the file's header comment. The schemes are
-  never merged silently; any future comparison layer must map them
-  explicitly, entry by entry.
+- **Helium — REMOVED Dec 21, 2026** (Gemini web, Helium tier,
+  Plus plan — the run Robert ruled Dec 19, 2026, 12:04 AM EST).
+  Was `helium.md` (21,329 bytes; SHA-256
+  `1626c61348fca9b24f9bcfc9120ccb8098ecbcde67dc83db976556a2f50eea62`).
+  **Removed on Robert's ruling (main chat, Dec 21, 2026 ~03:37
+  EST): "helium b3 run remove, only large flagship models plz."**
+  Helium was already out of the roster (its section was removed
+  from the NNT page Dec 20, 2026); the bible3 run now goes too.
+  The upstream source of record remains in the
+  christocentric-wisdom-framework repo (`nnt/runs/helium.md` @
+  `1802c283`) — the removal is from bible3, not from history.
+  **Standing preference, recorded with the removal: only large
+  flagship models in the NNT roster and runs from here on.**
 
 ## The rule for this folder
 

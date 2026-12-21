@@ -107,3 +107,19 @@ scripts and the extracted data are kept in
 `.batchwork/frontback/`). Counts at build: 30 commandments and
 18 ranked sins rendered in full; 261 book↔commandment feeds;
 258 §4 ledger rows; 66 T1-override paragraphs, verbatim.
+
+## Helium (B3) removal (Dec 21, 2026)
+
+On Robert's ruling (main chat, Dec 21, 2026 ~03:37 EST):
+"helium b3 run remove, only large flagship models plz" —
+`nnt/runs/helium.md` is REMOVED from this repo. The import
+record above stands as history (B3 was imported Dec 20, 2026;
+it is now removed). The upstream source of record remains in
+christocentric-wisdom-framework (`nnt/runs/helium.md` @
+`1802c283`). B2 (MiMo) stands; B1 (Muse Wonder, `440c654`)
+remains canonical and is untouched. Standing preference
+recorded with the removal: **only large flagship models** in
+the NNT roster/runs from here on. Scope note: the copies of
+the variants imported into bible2 and bible4 (Dec 20, 2026)
+are NOT touched by this ruling as scoped — whether they follow
+is Robert's separate decision, flagged to main.
