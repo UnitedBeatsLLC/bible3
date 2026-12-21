@@ -164,3 +164,19 @@ governs the work's identity in Robert's canon; the production
 record below governs what was built. Both stand on the record
 under their own labels; nothing is regenerated or re-edited
 under the definition without Robert's separate order.
+
+## Multiplier ruling — application to bible3 (Dec 21, 2026)
+
+**Multiplier ruling (Robert, Dec 21, 2026 ~06:32 EST, verbatim): "one trillion/10000x same thing in spirit, make it 1,000,000x MORE everywhere"**
+
+Application, stated plainly: **bible3's governing definition
+states no numeric multiplier of its own** (its intensity is
+expressed through bible2.5's register, crossed with NNT), so
+there is no figure in this work's definition to raise. What
+rises is the register it inherits: bible2.5's 1000x now
+stands at 1,000,000,000x under the same ruling (recorded in
+bible2.5's CONCEPT.md), and bible3's definition — bible2.5 x
+NNT, a little more extreme and modern and intense and
+dramatic — reads on that raised register. The shorthand
+equation carries no figure and is unchanged. This work's
+substance and production record are untouched.
