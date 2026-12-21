@@ -180,3 +180,17 @@ NNT, a little more extreme and modern and intense and
 dramatic — reads on that raised register. The shorthand
 equation carries no figure and is unchanged. This work's
 substance and production record are untouched.
+
+## Correction — multiplier figures (Dec 21, 2026)
+
+**Correction (Robert, Dec 21, 2026 ~06:39 EST, verbatim): "no idont want them multiplied again, bible2.5 = 1000x bible3= 10x more (slightly more) bible4 = 1million x more (a LOT more)"**
+
+This correction supersedes the multiplier application
+recorded above. The corrected ladder: bible2.5 = 1000x;
+**bible3 = 10x more than bible2.5 ("slightly more")** —
+the relative step Robert stated, now recorded in this
+work's definition record (bible3's definition previously
+stated no figure of its own); bible4 = 1,000,000x more
+than bible3 ("a LOT more"). The raised-register note above
+stands as superseded history, not erased. Substance and
+production record untouched.
