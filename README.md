@@ -52,3 +52,7 @@ amazing, emotional.
   (258 ledger rows across the 66 chapters), and the T1-override
   register (all 66 chapters' checks, verbatim). The volume —
   front matter, 66 chapters, back matter — is now complete.
+  **Published in full at
+  https://robertpelloni.com/bible3/full-text/** (front matter,
+  all 66 chapter pages, back matter) and released on GitHub as
+  "The Holiest Bible 3" (`the-holiest-bible-3-v1`).
