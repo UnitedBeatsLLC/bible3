@@ -95,3 +95,15 @@ verified byte-identical to the source tree by full recursive
 diff (excluding `.git`). The corpus now stands at the completed
 canon, and every chapter's §2 import is backed by the pinned
 tree in this repo.
+
+## Front/back matter build (Dec 21, 2026)
+
+Built on Robert's approval (Dec 21, 2026, ~00:00 EST). No pin
+changed: the front matter renders Input B1 at the standing pin
+`440c654` from `nnt/bible3-input/` JSON (programmatically, not
+retyped); the back matter is compiled mechanically from the 66
+chapters' §4/§5 apparatus sections (extraction + assembly
+scripts and the extracted data are kept in
+`.batchwork/frontback/`). Counts at build: 30 commandments and
+18 ranked sins rendered in full; 261 book↔commandment feeds;
+258 §4 ledger rows; 66 T1-override paragraphs, verbatim.

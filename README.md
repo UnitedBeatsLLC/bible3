@@ -39,3 +39,16 @@ amazing, emotional.
   Sumerian layer). Awaiting Robert/main review before mass production.
 - Master volume: **The Holiest Bible 3** — title ruled by Robert
   Dec 19, 2026, superseding the working title *The Holier Bible 3*.
+- **Chapters COMPLETE (Dec 20, 2026)** — all 66 in `chapters/`,
+  and the corpus formally re-pinned to the completed bible2 canon
+  (see `PINS.md`).
+- **Front and back matter BUILT (Dec 21, 2026)** — on Robert's
+  approval ("Start the front/back matter in parallel now"):
+  `front-matter.md` renders the pinned apparatus in full (the
+  hierarchy, the 30 synthesized commandments, the severity tiers
+  and the 18-sin table); `back-matter.md` compiles the two-way
+  commandment index (261 book↔commandment feeds, kinds marked as
+  the chapters mark them), the canon-wide severity leaderboard
+  (258 ledger rows across the 66 chapters), and the T1-override
+  register (all 66 chapters' checks, verbatim). The volume —
+  front matter, 66 chapters, back matter — is now complete.
