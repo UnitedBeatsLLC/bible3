@@ -141,3 +141,26 @@ the NNT roster/runs from here on. Scope note: the copies of
 the variants imported into bible2 and bible4 (Dec 20, 2026)
 are NOT touched by this ruling as scoped — whether they follow
 is Robert's separate decision, flagged to main.
+
+## Governing canon definition — the full text (Dec 21, 2026)
+
+Robert's governing definition of bible3 (main chat, Dec 21,
+2026 ~06:23 EST, verbatim): **"bible3 = bible2.5 * nnt
+(modernized retelling of each story using same primitives
+applied to modern characters, circumstances, and themes,
+mixing in lessons and rules from NNT, maybe a little more
+extreme and modern and intense and dramatic)."**
+
+This fuller definition supersedes the shorthand equation
+recorded above as the identity record; the shorthand stands
+as its abbreviation. **Definitional-vs-production note,
+labeled as before:** bible3 as built is the book-granularity
+NNT treatment over the imported bible2 closes (chapters =
+verbatim close + tier map, sin ledger, commandment feeds,
+worked overlay, T4 correlations) — it is NOT literally a
+modernized retelling with modern characters, circumstances,
+and themes as this definition describes. The definition
+governs the work's identity in Robert's canon; the production
+record below governs what was built. Both stand on the record
+under their own labels; nothing is regenerated or re-edited
+under the definition without Robert's separate order.
