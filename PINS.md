@@ -3,6 +3,24 @@
 Every imported tree in this repo is pinned to an exact upstream commit.
 Re-pinning is always deliberate and recorded here; nothing updates silently.
 
+## Canon definition (Robert, Dec 21, 2026)
+
+Robert's definition of what bible3 IS (main chat, Dec 21, 2026
+~05:36 EST, verbatim): **"bible3 = bible2.5 x NNT"** — the
+bible2.5 register (the fresh 1,000× generation of bible2:
+extreme, intense, dramatic, awesome, inspiring, modern,
+Bible-y, per his scope ruling of the same morning) crossed
+with the NNT (the New New Testament apparatus/variants layer).
+Recorded as his canon definition of the work's identity. It is
+a definition, not a change order: bible3 is complete and
+published, and nothing in this repo is regenerated, re-edited,
+or re-annotated under it. (Stated against the production
+record without contradiction: the chapters as built draw
+their §2 closes from the bible2 corpus and their apparatus
+from Input B1, the Muse Wonder NNT package — the definition
+names what the work is in Robert's canon; the pins below name
+what it was built from.)
+
 ## corpus/ — the bible2 corpus
 
 - Source: **robertpelloni/bible2**, commit
