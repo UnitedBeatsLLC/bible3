@@ -21,6 +21,19 @@ from Input B1, the Muse Wonder NNT package — the definition
 names what the work is in Robert's canon; the pins below name
 what it was built from.)
 
+**Ruling on the definition (Robert, Dec 29, 2026): REGENERATE
+ON 2.5.** The definition above stands unamended — bible3 IS
+bible2.5 × NNT — and bible3 is to be **regenerated on
+bible2.5 once bible2.5 exists**. Until that regeneration
+happens, the standing build (these chapters) and the
+Modernized Retelling carry the Bible 3 name as the current
+Bible 3; public copy may describe the regeneration as the
+plan, now that it is ruled. Nothing is regenerated today:
+bible2.5 is not yet generated (it is queued after bible5 in
+the production order). This note records the ruling; the
+regeneration slots behind bible2.5's completion when its
+production turn comes.
+
 ## corpus/ — the bible2 corpus
 
 - Source: **robertpelloni/bible2**, commit
