@@ -9,8 +9,10 @@ it, as written; the formal re-pin of bible3's `corpus/` tree to
 the completed canon is recorded in PINS.md as the trailing step.
 The **apparatus** is the NNT package (pin:
 christocentric-wisdom-framework `440c654`, Input B1 — Muse
-Wonder; B2 MiMo and B3 Helium stand imported as variants since
-Dec 20, 2026 and are not drawn on here); its wording is DRAFT
+Wonder; B2 MiMo stands imported as variants since
+Dec 20, 2026 and is not drawn on here; B3 Helium was removed
+on Robert's ruling, Dec 21, 2026 (flagship models only —
+see PINS.md)); its wording is DRAFT
 pending Robert's read-every-word pass. Everything else is
 **bible3's own layer** — mapping and framing at the 10,000×
 register, outside the imported text, labeled as its own.
