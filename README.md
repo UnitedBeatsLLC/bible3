@@ -1,58 +1,77 @@
-# bible3 — THE HOLIER BIBLE × THE NNT, at 10,000×
+# bible3 — The Holiest Bible 3
 
-Robert Pelloni's combined work: the **bible2 corpus** (the Bible reduced to
-hierarchical primitives and rewritten to make sense — 50 of 66 books closed)
-run through the **NNT christocentric apparatus** (the hierarchy of authority:
-Christ's sayings → Torah → rest of Scripture → correlative world wisdom; the
-synthesized commandments; the severity-ranked sins), at ten thousand times
-the extreme, intense, hilarious, insane, absurd, dramatic, cool, awesome,
-amazing, emotional.
+*Documentation rewritten Dec 29, 2026 — current status and
+scope. Rulings quoted below are verbatim and stand as
+recorded.*
 
-## The fidelity firewall (does not move)
+Robert Pelloni's Bible 3: every book of the Bible, carried in
+**bible2's** own words (its book close, imported verbatim) and
+audited against the **NNT christocentric apparatus** — the
+hierarchy of authority, the 30 synthesized commandments, the
+18 severity-ranked sins — chapter by chapter, with the
+apparatus's silences recorded, never backfilled.
 
-- `corpus/` is the bible2 corpus imported **byte-identical** at a pinned
-  commit (see `PINS.md`). Its §2 quotations and §3 rewrites are the only
-  scripture text in this work, and they are never edited here.
-- `nnt/` is the NNT apparatus imported **verbatim** at a pinned commit from
-  robertpelloni/christocentric-wisdom-framework (see `PINS.md`). bible3
-  consumes it; it does not fork it. Its own notations travel with it: the
-  tablet condensations are "temporary, dynamic examples only," and the run
-  is a labelled synthesis that claims to add nothing to Scripture.
-- bible3's own layer — tier maps, the commandment two-way index, per-book
-  sin ledgers with the T1-override check, Stage 3 overlay sheets, and the
-  intensified framing — lives in new, clearly marked bible3 material.
-  Corpus, apparatus, and framing are distinguishable at a glance.
-  Disagreements are kept as data, never harmonized.
+## Status: COMPLETE — released and published
 
-## Status
+- **66 of 66 chapters**, each in the full seven-section form
+  (cold open; the bible2 close verbatim; tier map; sin ledger
+  with the T1-override check; commandment feeds verified
+  against the apparatus's `basis_and_correlates` fields;
+  worked Stage 3 overlay; T4 correlations incl. the Sumerian
+  layer). 139,814 words of chapters; front and back matter
+  add 14,232 (the two-way commandment index: 261 feeds; the
+  severity leaderboard: 258 ledger rows; the T1-override
+  register complete). Total 154,046 words.
+- **GitHub Release:** "The Holiest Bible 3"
+  (`the-holiest-bible-3-v1`).
+- **Published in full:** https://robertpelloni.com/bible3/
+  and https://robertpelloni.com/bible3/full-text/ (66
+  chapter pages, front matter, back matter).
+- Print editions are on HOLD until revenue/lift. Nothing in
+  this repo implies print availability.
 
-- Combination plan: `docs/BIBLE3-PLAN.md` (structure approved for the home
-  question Dec 18, 2026: this repo, pinned imports).
-- Production order: pilot chapters Genesis / Matthew / Romans first, then
-  canonical order. Chapters finalize only for bible2-closed books.
-- **Pilot BUILT (Dec 19, 2026)** — `chapters/01-genesis.md`,
-  `chapters/02-matthew.md`, `chapters/03-romans.md`: each carries the
-  book's corpus close imported verbatim (verified byte-identical against
-  the pin), a tier map, a sin ledger with the T1-override check,
-  commandment feeds verified against the apparatus's own basis fields, a
-  worked Stage 3 overlay sheet, and T4 correlations (including the
-  Sumerian layer). Awaiting Robert/main review before mass production.
-- Master volume: **The Holiest Bible 3** — title ruled by Robert
-  Dec 19, 2026, superseding the working title *The Holier Bible 3*.
-- **Chapters COMPLETE (Dec 20, 2026)** — all 66 in `chapters/`,
-  and the corpus formally re-pinned to the completed bible2 canon
-  (see `PINS.md`).
-- **Front and back matter BUILT (Dec 21, 2026)** — on Robert's
-  approval ("Start the front/back matter in parallel now"):
-  `front-matter.md` renders the pinned apparatus in full (the
-  hierarchy, the 30 synthesized commandments, the severity tiers
-  and the 18-sin table); `back-matter.md` compiles the two-way
-  commandment index (261 book↔commandment feeds, kinds marked as
-  the chapters mark them), the canon-wide severity leaderboard
-  (258 ledger rows across the 66 chapters), and the T1-override
-  register (all 66 chapters' checks, verbatim). The volume —
-  front matter, 66 chapters, back matter — is now complete.
-  **Published in full at
-  https://robertpelloni.com/bible3/full-text/** (front matter,
-  all 66 chapter pages, back matter) and released on GitHub as
-  "The Holiest Bible 3" (`the-holiest-bible-3-v1`).
+## The regeneration ruling (Dec 29, 2026)
+
+Robert's governing definition stands unamended — bible3 =
+bible2.5 × NNT — and this build predates bible2.5, so it was
+built over bible2. **Ruled Dec 29, 2026: Bible 3 is to be
+regenerated on Bible 2.5 once 2.5 exists.** Until then, this
+build and *The Modernized Retelling*
+(UnitedBeatsLLC/bible3-retelling) are the current Bible 3.
+Nothing is regenerated today; the regeneration slots behind
+bible2.5's completion. See `PINS.md`.
+
+## Inputs and the fidelity firewall (does not move)
+
+- Input A — the bible2 corpus, pinned to the completed canon
+  (416 files byte-identical; see `PINS.md`). Its §2
+  quotations and §3 rewrites are the only scripture text in
+  this work and are never edited here.
+- Input B1 (canonical) — the Muse Wonder NNT package at pin
+  `440c654` (hierarchy, 30 commandments, 18 sins, tiers
+  I–V; the apparatus field is `basis_and_correlates`).
+  Tier VI ("Ambiguous Zone") comes from a sibling run and
+  carries its provenance flag wherever cited.
+- Input B2 — the MiMo v2.6 Pro run: variants only; no
+  chapter draws on it. The B3 Helium run was **removed**
+  Dec 21, 2026 on Robert's ruling (flagship models only);
+  chapter provenance headers were corrected Dec 29, 2026.
+- Corpus, apparatus, and bible3's own layer are
+  distinguishable at a glance. Disagreements are kept as
+  data, never harmonized.
+
+## The family
+
+- bible2 — *The Holier Bible* (complete):
+  https://robertpelloni.com/bible2/
+- bible2.5 — *The Holier Bible 2.5: XTREME Edition*
+  (staged): https://robertpelloni.com/bible2-5/
+- The Modernized Retelling (in production, paused):
+  https://robertpelloni.com/bible3-retelling/
+- bible4 — *The Holierest Bible 4: 2HOLY4U* (staged):
+  https://robertpelloni.com/bible4/
+- bible5 — *trinitrilogy REVELATIONZ: jesus vs goku*
+  (staged, public): https://robertpelloni.com/bible5/
+
+A work of United Beats Technology Company (United Beats
+LLC). By Robert Pelloni.
